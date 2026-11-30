@@ -47,5 +47,4 @@ Each screenshot shows the C output, the x86-64 output and the correctness check.
 ![Project specification, continued](screenshots/project_spec_2.png)
 
 ## Video
-
-VIDEO LINK HERE
+https://drive.google.com/file/d/1YxkVLJSU76SrfqJVIQ47GZ_sbdhhiGSQ/view?usp=sharing
