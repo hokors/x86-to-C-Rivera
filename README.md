@@ -1,6 +1,6 @@
 # Dot Product: C vs x86-64
 
-**Name:** Dustine Gian G. Rivera (S30D)
+**Name:** Dustine Gian G. Rivera (S30D) - solo
 
 Computes `sdot = A[0]*B[0] + A[1]*B[1] + ... + A[n-1]*B[n-1]` with a C kernel (`cdot.c`) and an x86-64 kernel (`asmdot.asm`). The x86-64 kernel uses scalar SIMD registers and instructions (`movsd`, `mulsd`, `addsd`).
 
