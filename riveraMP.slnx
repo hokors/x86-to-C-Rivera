@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="riveraMP/riveraMP.vcxproj" Id="ba118d54-4098-4ea6-8110-c584d4f59977" />
+</Solution>
